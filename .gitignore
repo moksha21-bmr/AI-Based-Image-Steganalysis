@@ -1,0 +1,36 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset files - never upload the full dataset
+data/
+*.jpg
+*.jpeg
+*.png
+*.zip
+
+# Model weights and checkpoints
+models/
+*.pth
+*.pt
+*.onnx
+
+# Results and generated files
+results/
+
+# Secrets and environment variables
+.env
+.env.*
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
